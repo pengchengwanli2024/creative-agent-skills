@@ -1,0 +1,18 @@
+{
+  "name": "libtv",
+  "displayName": "LibTV Film & Drama Studio",
+  "description": "6-skill short/comic-drama, continuity, plot-deduction, audio-timeline, 16:9 HTML director treatment, and LibTV Remote MCP suite with zero-dependency local storyboard compiler and media slicing scripts.",
+  "version": "1.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Break down this comic-drama script with cross-scene hook/foreshadowing audit, 2-view empty scenes, horizontal 3-view character sheets, and a 25-grid storyboard",
+    "Deconstruct this viral reference video frame-by-frame or surgically re-shoot seconds 11-14 without rebuilding the full video",
+    "Turn our project canvas assets into a polished 16:9 Chinese HTML Director's Treatment deck"
+  ],
+  "author": {
+    "name": "pengchengwanli2024",
+    "url": "https://github.com/pengchengwanli2024"
+  },
+  "homepage": "https://github.com/pengchengwanli2024/creative-agent-skills",
+  "repository": "https://github.com/pengchengwanli2024/creative-agent-skills"
+}

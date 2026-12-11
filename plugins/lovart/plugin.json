@@ -1,0 +1,18 @@
+{
+  "name": "lovart",
+  "displayName": "Lovart Creative Studio",
+  "description": "7-skill commercial creative suite distilled from Lovart 2.0 workflows and direct-manipulation patterns for brand VI, multi-size campaigns, e-commerce visuals, commercial TVC, visual polish, and brand skill distillation.",
+  "version": "2.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Direct a brand VI, 3D logo materials, packaging, and multi-size campaign kit across Lovart and Canva",
+    "Plan and produce a 15s 4K commercial video with Kling AI subject locking, same-source fallbacks, and invideo mastering",
+    "Package our approved campaign visuals and reference rules into a reusable local brand style skill"
+  ],
+  "author": {
+    "name": "pengchengwanli2024",
+    "url": "https://github.com/pengchengwanli2024"
+  },
+  "homepage": "https://github.com/pengchengwanli2024/creative-agent-skills",
+  "repository": "https://github.com/pengchengwanli2024/creative-agent-skills"
+}

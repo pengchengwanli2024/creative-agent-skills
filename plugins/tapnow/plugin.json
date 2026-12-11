@@ -1,0 +1,18 @@
+{
+  "name": "tapnow",
+  "displayName": "TapNow Creative Studio",
+  "description": "5-skill node-canvas and film-directing suite featuring 4-wheel cinema camera optics, 3D white-box pre-vis, contact-sheet grid slicing (slice_grid.py), character asset packs, modular 3s growth ad hook labs, and deterministic code-video pipelines.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Direct a 24s unbroken one-take video with 3D white-box pre-vis, IMAX lens specs, and a 3x3 sliced storyboard",
+    "Build a compliant character turnaround asset pack and bind subjects across Kling Elements and TapNow",
+    "Turn one winning product video into a 3s hook-test matrix, localized JP/DE cuts, and a Remotion+invideo launch cut"
+  ],
+  "author": {
+    "name": "pengchengwanli2024",
+    "url": "https://github.com/pengchengwanli2024"
+  },
+  "homepage": "https://github.com/pengchengwanli2024/creative-agent-skills",
+  "repository": "https://github.com/pengchengwanli2024/creative-agent-skills"
+}
